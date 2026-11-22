@@ -51,6 +51,7 @@ in
     ".claude/settings.json".source = mkSymlink "${hmDir}/claude/settings.json";
     ".claude/CLAUDE.md".source = mkSymlink "${hmDir}/AGENTS.md";
     ".pi/agent/AGENTS.md".source = mkSymlink "${hmDir}/AGENTS.md";
+    ".codex/AGENTS.md".source = mkSymlink "${hmDir}/AGENTS.md";
     ".pi/agent/settings.json".source = mkSymlink "${hmDir}/pi/settings.json";
   };
 
