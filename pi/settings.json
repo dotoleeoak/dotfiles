@@ -4,7 +4,6 @@
   "defaultModel": "claude-opus-5-5",
   "defaultThinkingLevel": "xhigh",
   "defaultTools": ["+codemode"],
-  "theme": "dark-plain",
   "showHardwareCursor": true,
   "packages": [
     "npm:pi-web-access",
