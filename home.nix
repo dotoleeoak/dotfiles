@@ -23,6 +23,7 @@ in
     starship
     tmux
     tree
+    tree-sitter
     xxh
     yazi
     zoxide
