@@ -43,7 +43,6 @@ in
     typescript-language-server
     uv
     yaml-language-server
-    yarn
   ];
 
   home.file = {
