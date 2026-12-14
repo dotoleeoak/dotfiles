@@ -65,7 +65,7 @@ require("lazy").setup({
                 vim.lsp.enable("ruff")
                 vim.lsp.enable("rust_analyzer")
                 vim.lsp.enable("starpls")
-                vim.lsp.enable("terraformls")
+                vim.lsp.enable("tofu_ls")
                 vim.lsp.enable("ts_ls")
                 vim.lsp.enable("yamlls")
             end,

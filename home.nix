@@ -33,6 +33,7 @@ in
     bazelisk
     kubectl
     nixfmt
+    opentofu
     pnpm
     prettier
     pyrefly
@@ -40,6 +41,7 @@ in
     ruff
     rustup
     stylua
+    tofu-ls
     typescript-language-server
     uv
     yaml-language-server
@@ -120,7 +122,6 @@ in
       ceph = "podman run -it --rm -v ~/.ceph:/etc/ceph quay.io/ceph/ceph:v20 ceph";
       k = "kubectl";
       lg = "lazygit";
-      tf = "terraform";
       vi = "nvim";
       vim = "nvim";
     };
