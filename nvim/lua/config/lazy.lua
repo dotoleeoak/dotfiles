@@ -145,10 +145,13 @@ require("lazy").setup({
             opts = function()
                 return {
                     formatters_by_ft = {
+                        ["*"] = { "trim_newlines", "trim_whitespace" },
+                        ["terraform-vars"] = { "tofu_fmt" },
                         bzl = { "buildifier" },
                         cmake = { "cmake_format" },
                         cpp = { "clang-format" },
                         go = { "gofmt" },
+                        hcl = { "tofu_fmt" },
                         javascript = { "prettier" },
                         javascriptreact = { "prettier" },
                         jsonnet = { "jsonnetfmt" },
@@ -157,12 +160,11 @@ require("lazy").setup({
                         python = { "ruff_fix", "ruff_format" },
                         rust = { "rustfmt" },
                         sh = { "shfmt" },
-                        terraform = { "terraform_fmt" },
-                        tf = { "terraform_fmt" },
+                        terraform = { "tofu_fmt" },
+                        tf = { "tofu_fmt" },
                         typescript = { "prettier" },
                         typescriptreact = { "prettier" },
                         yaml = { "prettier" },
-                        ["*"] = { "trim_newlines", "trim_whitespace" },
                     },
                     format_on_save = {
                         lsp_format = "fallback",
